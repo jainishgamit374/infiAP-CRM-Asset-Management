@@ -1,0 +1,14 @@
+{
+  "name": "infiap-crm-asset-management",
+  "version": "1.0.0",
+  "description": "infiAP CRM & Asset Management",
+  "scripts": {
+    "seed": "cd backend && npm run seed",
+    "start": "cd backend && npm start",
+    "dev": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:all": "npm run dev & npm run dev:frontend",
+    "test": "cd backend && npm test"
+  },
+  "devDependencies": {}
+}
